@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-tinos: "Tinos", serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-manrope: "Manrope", sans-serif;
+  --font-dm-sans: "DM Sans", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+
+  --color-primary: #fafafa;
+  --color-accent: #00679a;
+  --color-secondary: #010101;
+}
